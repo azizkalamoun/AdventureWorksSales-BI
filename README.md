@@ -6,6 +6,10 @@ End-to-end business intelligence solution for AdventureWorks sales analytics, bu
 
 This solution delivers sales performance analytics by extracting, transforming, and loading data from the **AdventureWorks2022** transactional database into a dedicated **Sales** data warehouse, serving an **SSAS Multidimensional OLAP cube** queried by **Power BI**.
 
+## Power BI Demo
+
+https://github.com/user-attachments/assets/fd300920-f47b-4343-8f57-944daca55c95
+
 **Layers:**
 
 - **SSIS (ETL Layer)** — `projet_sales/` — Extracts from `AdventureWorks2022`, transforms (data conversion, lookup, merge join), and loads dimension/fact tables into the `Sales` data warehouse.
