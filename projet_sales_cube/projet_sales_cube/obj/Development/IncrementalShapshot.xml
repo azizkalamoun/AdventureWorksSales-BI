@@ -1,0 +1,96 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>AdventureWorks_Sales_Cube</Database>
+    <Server>AFFECTUM\MSSQLSERVER2</Server>
+    <ConnectionString>Data Source=AFFECTUM\MSSQLSERVER2;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>MJZdzIdmlJNjL5h6XvqUYHCUQII=30/4/2026 10:57:17 PM22/4/2026 7:01:09 PM</TimeStamp>
+        <ID>
+          <String>Sales</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>rk4zM5QGYRGBJXdHFnWq6ciRL4Y=03/5/2026 12:41:02 AM30/4/2026 11:43:24 AM</TimeStamp>
+        <ID>
+          <String>AdventureWorks_DSV</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>7wzUD0GH+mXgMuX+g4LK1bsWYK4=03/5/2026 12:24:29 AM02/5/2026 10:54:15 AM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>IZjBzxwP45s54+ZomFzHiugh/f8=03/5/2026 12:02:00 AM02/5/2026 10:54:15 AM</TimeStamp>
+        <ID>
+          <String>Produit</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>6M5K28fBHe7zcym8l/rZ99BR+J0=02/5/2026 11:41:06 AM02/5/2026 10:54:15 AM</TimeStamp>
+        <ID>
+          <String>Credit Card</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>9rFH4QywRWRorAmWRLHPm2zMCxo=02/5/2026 11:39:27 AM02/5/2026 10:54:15 AM</TimeStamp>
+        <ID>
+          <String>Customer</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>2xgrBOWYWdRnxVaKlgf9znTX4a8=02/5/2026 11:41:06 AM02/5/2026 10:54:15 AM</TimeStamp>
+        <ID>
+          <String>Territory</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>3fOUF3GXmAxfgZ45JnIe+py9LPQ=02/5/2026 10:54:15 AM02/5/2026 10:54:15 AM</TimeStamp>
+        <ID>
+          <String>Fact Sales</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>fi8MnR3w4CUG6CNOkMJRJ/yLtUw=03/5/2026 1:17:21 AM02/5/2026 10:54:14 AMwq+Z6KHXa5o38u++VDpvUQ5lzu4=02/5/2026 10:54:15 AM02/5/2026 10:54:14 AM</TimeStamp>
+        <ID>
+          <String>AdventureWorks Sales Cube</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>qNWpf/AVLeLya7jTY4OZOtB+gm4=30/4/2026 10:51:55 AM22/4/2026 7:01:09 PM</TimeStamp>
+      <ID>
+        <String>AdventureWorks_Sales_Cube</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-05-03T00:17:25.416667Z</LastDeployed>
+</DeploymentSnapshot>

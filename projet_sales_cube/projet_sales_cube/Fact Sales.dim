@@ -1,0 +1,236 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="f06666e2-c391-4e06-a31e-432ee4990695" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Fact Sales</ID>
+  <Name>Fact Sales</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="255b5358-7b01-4f6c-b191-d2f66906c43b">
+    <DataSourceViewID>AdventureWorks_DSV</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="4488e754-a6c9-4872-9375-e86cbc6e2265">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="70627f76-ee79-4137-9d70-aaebceb04e4a">
+      <ID>New Sales Order ID</ID>
+      <Name>New Sales Order ID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="07aa5899-df0a-4487-8aeb-effde66a0e99">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5a2a4ffa-f0e7-43ce-9b75-4a66e605c541">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>newSalesOrderID</ColumnID>
+          </Source>
+        </KeyColumn>
+        <KeyColumn dwd:design-time-name="2434c039-cef4-444e-ba71-814296d052e2">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0bbcce40-92d5-4436-8cb2-1c5809736af0">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>newSalesOrderDetailID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="89ef3824-d16b-4f7b-adc8-64bdba776dea">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="058d646c-bbae-43ab-b1fc-bb1275fb2902">
+          <TableID>dbo_Fact_sales</TableID>
+          <ColumnID>newSalesOrderID</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="f1af7345-54e1-41ac-b244-ac1d70ca4b8c">
+          <AttributeID>Order Date Key</AttributeID>
+          <Name>Order Date Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5713a59d-1b91-4c6c-8772-1e2ef0f76538">
+          <AttributeID>New Product ID</AttributeID>
+          <Name>New Product ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0721919f-b3fb-4ada-a94b-73983c4bea38">
+          <AttributeID>New Credit Card ID</AttributeID>
+          <Name>New Credit Card ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1b8af39f-b55c-4c59-bd57-49d1bf76cbc8">
+          <AttributeID>New Customer ID</AttributeID>
+          <Name>New Customer ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="af32cdad-0d84-4d18-9765-ae1e04d6f0e5">
+          <AttributeID>Ship Date Key</AttributeID>
+          <Name>Ship Date Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="89a43933-4d14-46f9-94dc-b724524cd349">
+          <AttributeID>New Territory ID</AttributeID>
+          <Name>New Territory ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1fd57a85-28cc-427f-9001-ae19c27a07e3">
+          <AttributeID>Due Date Key</AttributeID>
+          <Name>Due Date Key</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3c4ce667-9442-455a-8adc-9aa5aa3b2c71">
+      <ID>Order Date Key</ID>
+      <Name>Order Date Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4924a772-2bf6-4145-8054-555ba1585648">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a19e1bf8-0f61-4aaa-8186-0e5783c45887">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>OrderDateKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="27347372-5a8b-413b-8e88-22279eef6a0d">
+      <ID>New Product ID</ID>
+      <Name>New Product ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="188eb913-a8e4-4e81-a246-a188ac5e6697">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="917986a9-c3b8-4627-96c3-98e990e90c08">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>newProductID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3b75fe32-f338-479d-b676-ad0eb358d23e">
+      <ID>New Credit Card ID</ID>
+      <Name>New Credit Card ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1fccceb1-5716-4061-b323-4f30aae77cf7">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8529aa1f-07df-4efe-b56d-1e34cf54fbef">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>newCreditCardID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="afe44426-95ad-4773-adbb-61e7ef6efa56">
+      <ID>New Customer ID</ID>
+      <Name>New Customer ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7daba168-51e6-4efa-b055-9e32aeab66c1">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="83bad829-98f9-4da2-8856-19ec43520972">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>newCustomerID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b3d516d2-9d24-4598-9d71-6b1311bb49b8">
+      <ID>Ship Date Key</ID>
+      <Name>Ship Date Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c4935a00-5b38-44e0-b264-e61a09f641b6">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0fc404c3-1b79-4b6e-8a50-4ffc7b14c2e9">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>ShipDateKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="42f0e2a4-e3b8-40a6-8154-7c27b9233d2b">
+      <ID>New Territory ID</ID>
+      <Name>New Territory ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fd5e650f-91e6-4abf-9fb0-0ce63652a3ac">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="555f22c0-52b0-4416-8e4d-c8d246835bae">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>newTerritoryID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="05511e81-ecfa-431c-8b21-c95e17e5dfb0">
+      <ID>Due Date Key</ID>
+      <Name>Due Date Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="270c5c94-e6e7-42b9-bc3d-c40d5771439a">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e9e2d206-19c5-4ba2-abbf-a6907f8f3dbb">
+            <TableID>dbo_Fact_sales</TableID>
+            <ColumnID>DueDateKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
